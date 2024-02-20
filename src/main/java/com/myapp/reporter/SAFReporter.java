@@ -1,7 +1,6 @@
 package com.myapp.reporter;
 
 import java.io.File;
-import java.io.IOException;
 import java.net.InetAddress;
 import java.net.UnknownHostException;
 import java.nio.file.Path;
@@ -201,9 +200,6 @@ public class SAFReporter {
 				} else
 					eTest.log(status, message);
 			}
-		} catch (IOException e) {
-			Log.error("IO Exception while writing data in SAF Reporter", e);
-			eTest.log(status, e);
 		} catch (Exception e) {
 			Log.error("Exception while writing data in SAF Reporter", e);
 			eTest.log(status, e);
@@ -278,7 +274,7 @@ public class SAFReporter {
 	}
 
 	public void error(String string) {
-		log(Status.ERROR, string, null, false);
+		log(Status.FAIL, string, null, false);
 		Log.error(string);
 	}
 

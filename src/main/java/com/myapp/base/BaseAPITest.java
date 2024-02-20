@@ -253,10 +253,10 @@ public abstract class BaseAPITest {
 			sparkReporter.config().setDocumentTitle("Test Status Report");
 			sparkReporter.config().setReportName("Automation Execution Report");
 			sparkReporter.config().setProtocol(Protocol.HTTPS);
-			sparkReporter.config().setJS("js-string");
+			sparkReporter.config().setJs("js-string");
 			sparkReporter.config().setEncoding("utf-8");
-			sparkReporter.config().enableTimeline(true);
-			sparkReporter.config().setCSS("css-string");
+			sparkReporter.config().setTimelineEnabled(true);
+			sparkReporter.config().setCss("css-string");
 
 			extentReports.attachReporter(sparkReporter);
 			Log.info("Extent reports initialized successfully");

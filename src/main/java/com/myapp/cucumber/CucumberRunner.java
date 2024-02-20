@@ -31,7 +31,7 @@ import io.cucumber.testng.TestNGCucumberRunner;
  * test case and automatically picks test case name with the combination of
  * Feature name, Scenario name and example values.
  */
-@CucumberOptions(strict = true, plugin = { "pretty", "html:cucumber-reports", "json:cucumber-reports/cucumber.json",
+@CucumberOptions(plugin = { "pretty", "html:cucumber-reports", "json:cucumber-reports/cucumber.json",
 		"junit:cucumber-reports/cucumber.xml" }, glue = { "com.adecco.glue", "com.adecco.cucumber" })
 public class CucumberRunner extends BaseSeleniumTest {
 

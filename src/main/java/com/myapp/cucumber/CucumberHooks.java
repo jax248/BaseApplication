@@ -23,7 +23,7 @@ public class CucumberHooks {
 		if (scenario.isFailed()) {
 			final byte[] screenshot = ((TakesScreenshot) BaseSeleniumTest.getDriver())
 					.getScreenshotAs(OutputType.BYTES);
-			scenario.embed(screenshot, "image/png", "Failed Screenshot");
+			scenario.attach(screenshot, "image/png", "Failed Screenshot");
 		}
 	}
 }

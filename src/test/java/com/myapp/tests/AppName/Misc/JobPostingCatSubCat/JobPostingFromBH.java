@@ -242,7 +242,7 @@ public class JobPostingFromBH extends BaseSeleniumTest {
 		excelWriter = new ExcelWriter(excelFileNamePath);
 
 		Color fontBlackColor = new Color(0, 0, 0);
-		XSSFColor xssfFontBlackColor = new XSSFColor(fontBlackColor);
+		XSSFColor xssfFontBlackColor = new XSSFColor(fontBlackColor, null);
 
 		normalCellStyle = excelWriter.getNormalCellStyle("Calibri", (short) 11, xssfFontBlackColor, false);
 
@@ -274,10 +274,10 @@ public class JobPostingFromBH extends BaseSeleniumTest {
 	private synchronized void writeExcelHeader() {
 
 		Color fontDarkBlueColor = new Color(0, 0, 128);
-		XSSFColor xssfFontDarkBlueColor = new XSSFColor(fontDarkBlueColor);
+		XSSFColor xssfFontDarkBlueColor = new XSSFColor(fontDarkBlueColor, null);
 
 		Color backgroundGrayishColor = new Color(150, 150, 150);
-		XSSFColor xssfBackgroundGrayishColor = new XSSFColor(backgroundGrayishColor);
+		XSSFColor xssfBackgroundGrayishColor = new XSSFColor(backgroundGrayishColor, null);
 
 		XSSFCellStyle headerCellStyle = excelWriter.getNormalCenterCellStyle("Arial", (short) 9, true,
 				xssfFontDarkBlueColor, xssfBackgroundGrayishColor);
