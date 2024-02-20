@@ -1,0 +1,20 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="SuiteName" parallel="methods" thread-count="1"
+	data-provider-thread-count="1">
+	<parameter name="feature.file.name"
+		value="CucumberTest.feature" />
+	<parameter name="tag.name.exclude" value="NA" />
+	<listeners>
+		<listener
+			class-name="com.myapp.listeners.TestResultsAnalyzer" />
+	</listeners>
+	<test name="Test Name">
+		<classes>
+			<class name="com.myapp.cucumber.CucumberRunner">
+				<methods>
+					<include name="executeCucumberTests" />
+				</methods>
+			</class>
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->
